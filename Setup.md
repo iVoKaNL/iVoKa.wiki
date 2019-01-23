@@ -8,7 +8,7 @@ Select Application Server (if not already) -> Tomcat (location to tomcat)
 Next (give name and select path) -> Finish
 #5
 - File -> Project Structure (add library)
-- + (Java)
+- \+ (Java)
 - select 'tomcat-catalina-9.0.14.jar'
 - open
 - ok
