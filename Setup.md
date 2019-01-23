@@ -1,12 +1,12 @@
-#1
+# 1
 New project
-#2
+# 2
 Select 'Java Enterprise' -> 'Web Application'
-#3
+# 3
 Select Application Server (if not already) -> Tomcat (location to tomcat)
-#4
+# 4
 Next (give name and select path) -> Finish
-#5
+# 5
 - File -> Project Structure (add library)
 - \+ (Java)
 - select 'tomcat-catalina-9.0.14.jar'
@@ -14,5 +14,5 @@ Next (give name and select path) -> Finish
 - ok
 - apply
 - ok
-#6
+# 6
 Start developing
